@@ -2,7 +2,7 @@
 
 
 ## Descrizione
-**uBiddrazzu** (uB o µB) è un motore scacchistico realizzato a fini didattici da programmatori amatoriali.
+**uBiddrazzu** (uB o µB) è un motore scacchistico realizzato a fini didattici da un programmatore amatoriale.
 
 
 ## Utilizzo
@@ -18,4 +18,3 @@ Questo progetto è sotto la tutela della licenza **GNU General Public License v3
 
 ## Mantenitori
 - [computerpapi](https://github.com/computerpapi)
-- [nerocitrigno](https://github.com/nerocitrigno)
